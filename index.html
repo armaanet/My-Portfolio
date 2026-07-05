@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARMAAN PANDEY // Software Engineer</title>
+    <meta name="description" content="Armaan Pandey — Software Engineer. Builder of intelligent systems, mobile apps, and automation tools.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ── NAV ─────────────────────────────────────────────────────────── -->
+    <nav>
+        <div class="nav-inner">
+            <div class="nav-logo">
+                ap<span>@portfolio</span>:~$
+            </div>
+            <ul class="nav-links">
+                <li><a href="#projects" data-section="projects">projects</a></li>
+                <li><a href="#skills" data-section="skills">skills</a></li>
+                <li><a href="#experience" data-section="experience">experience</a></li>
+                <li><a href="#contact" data-section="contact">contact</a></li>
+            </ul>
+            <div class="nav-status">available for work</div>
+        </div>
+    </nav>
+
+    <!-- ── HERO ────────────────────────────────────────────────────────── -->
+    <section id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <p class="hero-eyebrow">// initializing portfolio.exe</p>
+
+                <h1 class="glitch-name" data-text="ARMAAN PANDEY" aria-label="Armaan Pandey">ARMAAN PANDEY</h1>
+
+                <p class="hero-tagline">
+                    <span class="accent">Software Engineer</span>
+                    &nbsp;//&nbsp;
+                    Systems thinker, code minimalist
+                    <span class="cursor" aria-hidden="true"></span>
+                </p>
+
+                <div class="hero-meta">
+                    <div class="hero-meta-item">location &nbsp;<span>India</span></div>
+                    <div class="hero-meta-item">status &nbsp;<span>open to opportunities</span></div>
+                    <div class="hero-meta-item">focus &nbsp;<span>full-stack · mobile · AI</span></div>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">./view_work</a>
+                    <a href="#contact" class="btn btn-ghost">./get_in_touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── PROJECTS ─────────────────────────────────────────────────────── -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-prompt">ls ./projects --sort=impact</div>
+
+            <div class="projects-grid">
+
+                <!-- Project 1: PRAMAP -->
+                <article class="project-card reveal">
+                    <div class="project-index">01 / PROJECT</div>
+                    <h3 class="project-name">PRAMAP</h3>
+                    <p class="project-desc">
+                        Precision Geographic Calibration &amp; Multi-Agent Market Intelligence
+                        for Smallholder Farmer Resilience. An AI-powered mobile platform helping
+                        farmers with crop diagnostics, weather insights, and market intelligence.
+                    </p>
+                    <div class="project-stack">
+                        <span class="tag lang">React Native</span>
+                        <span class="tag lang">Python</span>
+                        <span class="tag">Expo Router</span>
+                        <span class="tag">Supabase</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">Gemini 1.5 Flash</span>
+                        <span class="tag">Groq</span>
+                        <span class="tag">Open-Meteo</span>
+                    </div>
+                    <div class="project-links">
+                        <span style="font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);">⊘ Private Repo</span>
+                    </div>
+                </article>
+
+                <!-- Project 2: GATE0 -->
+                <article class="project-card reveal">
+                    <div class="project-index">02 / PROJECT</div>
+                    <h3 class="project-name">GATE0</h3>
+                    <p class="project-desc">
+                        A gated community access control app featuring QR code generation
+                        and scanning for secure, serverless visitor management and entry tracking.
+                    </p>
+                    <div class="project-stack">
+                        <span class="tag lang">React Native</span>
+                        <span class="tag">Expo Camera</span>
+                        <span class="tag">QR Code</span>
+                        <span class="tag">Firebase</span>
+                        <span class="tag">Serverless</span>
+                    </div>
+                    <div class="project-links">
+                        <span style="font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);">⊘ Private Repo</span>
+                    </div>
+                </article>
+
+                <!-- Project 3: WhatsApp AI Assistant -->
+                <article class="project-card reveal">
+                    <div class="project-index">03 / PROJECT</div>
+                    <h3 class="project-name">WhatsApp AI Assistant</h3>
+                    <p class="project-desc">
+                        A Python-based AI assistant for WhatsApp that leverages Gemini
+                        for intelligent responses, with scheduled messaging and persistent
+                        conversation history.
+                    </p>
+                    <div class="project-stack">
+                        <span class="tag lang">Python</span>
+                        <span class="tag">Flask</span>
+                        <span class="tag">Twilio</span>
+                        <span class="tag">Gemini AI</span>
+                        <span class="tag">APScheduler</span>
+                        <span class="tag">SQLite</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/armaanet/WhatsApp_Automation" target="_blank" rel="noopener">↗ GitHub</a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ── SKILLS ────────────────────────────────────────────────────────── -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-prompt">cat ./skills.json | jq</div>
+
+            <div class="skills-terminal reveal">
+                <div class="terminal-titlebar">
+                    <div class="terminal-dot dot-red"></div>
+                    <div class="terminal-dot dot-yellow"></div>
+                    <div class="terminal-dot dot-green"></div>
+                    <span>armaan@portfolio — skills</span>
+                </div>
+                <div class="terminal-body">
+
+                    <div class="skill-group">
+                        <div class="skill-group-label">languages</div>
+                        <ul class="skill-list">
+                            <li>Python</li>
+                            <li>JavaScript</li>
+                            <li>TypeScript</li>
+                            <li>SQL</li>
+                            <li>HTML / CSS</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <div class="skill-group-label">frontend &amp; mobile</div>
+                        <ul class="skill-list">
+                            <li>React Native (Expo)</li>
+                            <li>Expo Router</li>
+                            <li>React.js</li>
+                            <li>Responsive Design</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <div class="skill-group-label">backend &amp; data</div>
+                        <ul class="skill-list">
+                            <li>FastAPI · Flask</li>
+                            <li>Supabase · Firebase</li>
+                            <li>SQLite · PostgreSQL</li>
+                            <li>REST APIs</li>
+                            <li>Twilio</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <div class="skill-group-label">AI &amp; tools</div>
+                        <ul class="skill-list">
+                            <li>Gemini AI · Groq</li>
+                            <li>google-generativeai</li>
+                            <li>Git · GitHub</li>
+                            <li>Docker</li>
+                            <li>APScheduler</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── EXPERIENCE ────────────────────────────────────────────────────── -->
+    <section id="experience">
+        <div class="container">
+            <div class="section-prompt">git log --author="Armaan" --format=oneline</div>
+
+            <div class="exp-log">
+
+                <!-- Role 1: Nestyd -->
+                <div class="exp-entry reveal">
+                    <div class="exp-meta">
+                        <div class="exp-date">Apr 2026 — Present</div>
+                        <div class="exp-commit">d4e7a1b</div>
+                    </div>
+                    <div class="exp-body">
+                        <div class="exp-role">Co-Founder</div>
+                        <div class="exp-company">Nestyd &nbsp;·&nbsp; Self-employed</div>
+                        <div class="exp-desc">
+                            Co-Founder of Nestyd, a startup focused on revolutionizing
+                            interior planning and design. Collaborated with a team to develop
+                            an innovative prototype aimed at transforming how people design
+                            and visualize living spaces.
+                        </div>
+                        <div class="exp-tags">
+                            <span class="tag">Engineering</span>
+                            <span class="tag">Visual Web Dev</span>
+                            <span class="tag">Product Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Role 2: RKM PowerGen -->
+                <div class="exp-entry reveal">
+                    <div class="exp-meta">
+                        <div class="exp-date">Jun 2025 — Jul 2025</div>
+                        <div class="exp-commit">b82f903</div>
+                    </div>
+                    <div class="exp-body">
+                        <div class="exp-role">Information Technology Operations Intern</div>
+                        <div class="exp-company">RKM PowerGen Pvt. Ltd. &nbsp;·&nbsp; Internship</div>
+                        <div class="exp-desc">
+                            Interned with the IT department at RKM Power Gen Pvt. Ltd.,
+                            a leading 1440 MW power plant. Observed the critical role of
+                            IT infrastructure in large-scale industrial operations and
+                            gained hands-on experience with enterprise systems.
+                        </div>
+                        <div class="exp-tags">
+                            <span class="tag">IT Infrastructure</span>
+                            <span class="tag">Engineering</span>
+                            <span class="tag">Operations</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CONTACT ───────────────────────────────────────────────────────── -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-prompt">./contact --open-channel</div>
+
+            <div class="contact-shell reveal">
+                <div class="terminal-titlebar">
+                    <div class="terminal-dot dot-red"></div>
+                    <div class="terminal-dot dot-yellow"></div>
+                    <div class="terminal-dot dot-green"></div>
+                    <span>new_message → armaanpandey9@outlook.com</span>
+                </div>
+
+                <div class="contact-form">
+                    <div class="form-row">
+                        <label class="form-label" for="name">sender.name</label>
+                        <input class="form-input" type="text" id="name" name="name" placeholder="Your name"
+                            autocomplete="name">
+                    </div>
+                    <div class="form-row">
+                        <label class="form-label" for="email">sender.email</label>
+                        <input class="form-input" type="email" id="email" name="email" placeholder="you@example.com"
+                            autocomplete="email">
+                    </div>
+                    <div class="form-row">
+                        <label class="form-label" for="message">payload.message</label>
+                        <textarea class="form-textarea" id="message" name="message" rows="5"
+                            placeholder="What's on your mind?"></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="button" onclick="handleFormSubmit(event)">
+                            ./send_message
+                        </button>
+                        <span id="form-status" style="font-size:12px;color:var(--muted);"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-links">
+                <a href="https://github.com/armaanet" target="_blank" rel="noopener" class="contact-link">GitHub</a>
+                <a href="https://www.linkedin.com/in/armaan-pandey" target="_blank" rel="noopener" class="contact-link">LinkedIn</a>
+                <a href="https://x.com/armaanpandey_x" target="_blank" rel="noopener" class="contact-link">Twitter / X</a>
+                <a href="mailto:armaanpandey9@outlook.com" class="contact-link">Email</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ── FOOTER ────────────────────────────────────────────────────────── -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-copy">
+                © 2025 <span>ARMAAN PANDEY</span> · built with intention, not templates
+            </div>
+            <div class="footer-right">
+                <a href="https://github.com/armaanet" target="_blank" rel="noopener">view source ↗</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
