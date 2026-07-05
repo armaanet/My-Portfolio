@@ -58,11 +58,11 @@
 })();
 
 /**
- * Form submission handler.
- * Currently shows a placeholder success message.
- * TODO: Wire to Formspree, EmailJS, or a custom backend API.
+ * Form submission handler — powered by Web3Forms.
+ * Sends form data to armaanpandey9@outlook.com via the Web3Forms API.
+ * Docs: https://web3forms.com
  */
-function handleFormSubmit(event) {
+async function handleFormSubmit(event) {
     const btn = event.currentTarget;
     const status = document.getElementById('form-status');
     const name = document.getElementById('name').value.trim();
@@ -81,16 +81,44 @@ function handleFormSubmit(event) {
         return;
     }
 
-    // TODO: Replace the block below with your actual API call
+    // Disable button and show loading state
     btn.disabled = true;
     btn.textContent = '// sending...';
     status.style.color = 'var(--muted)';
     status.textContent = '';
 
-    setTimeout(() => {
-        // Simulated success — remove this when wiring a real endpoint
-        status.style.color = 'var(--accent)';
-        status.textContent = '✓ message sent';
-        btn.textContent = '✓ sent';
-    }, 800);
+    try {
+        const response = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({
+                access_key: 'c9b02525-5006-4989-8233-494a4045ac74',
+                name: name,
+                email: email,
+                message: msg,
+                subject: `Portfolio message from ${name}`,
+                from_name: 'Armaan Portfolio'
+            })
+        });
+
+        const result = await response.json();
+
+        if (result.success) {
+            status.style.color = 'var(--accent)';
+            status.textContent = '✓ message sent';
+            btn.textContent = '✓ sent';
+            // Clear the form fields
+            document.getElementById('name').value = '';
+            document.getElementById('email').value = '';
+            document.getElementById('message').value = '';
+        } else {
+            throw new Error(result.message || 'Submission failed');
+        }
+    } catch (err) {
+        status.style.color = 'var(--danger)';
+        status.textContent = '✗ failed to send, try again';
+        btn.disabled = false;
+        btn.textContent = './send_message';
+        console.error('Form error:', err);
+    }
 }
