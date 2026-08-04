@@ -753,6 +753,28 @@ section {
     line-height: 1.65;
 }
 
+.exp-bullets {
+    list-style: none;
+    font-size: 13px;
+    color: var(--text-dim);
+    line-height: 1.65;
+}
+
+.exp-bullets li {
+    position: relative;
+    padding-left: 1.2rem;
+    margin-bottom: 0.4rem;
+}
+
+.exp-bullets li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-size: 10px;
+    top: 0.1rem;
+}
+
 .exp-tags {
     display: flex;
     flex-wrap: wrap;
